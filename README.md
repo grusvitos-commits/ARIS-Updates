@@ -10,13 +10,17 @@
 
 ## Скачать приложение
 
-**Актуальная проверенная тестовая сборка для ручной установки: TEST46 R1 (versionCode 46).**
+**Актуальная публичная тестовая сборка для ручной установки: TEST48 (versionCode 48).**
 
-[Скачать TEST46 R1 с GitHub](https://github.com/grusvitos-commits/ARIS-Updates/releases/tag/test-v46). APK: `ARIS_TEST46_SCANNER_FIX_R1.apk`. Размер: 122 150 817 байт. SHA-256: `ce38a233e2eb5d9da91c4707b26c91e835006623251fa94ee71f15341be06a5e`.
+[Скачать TEST48 с GitHub](https://github.com/grusvitos-commits/ARIS-Updates/releases/tag/test-v48). APK: `ARIS_TEST48_LISTS_TOPICS.apk`. Размер: 122 150 817 байт. SHA-256: `69b222217e24f4e0f11275a1402b3d72fd1f314a0a6f3119b9a15a1770e47ca5`.
+
+Сертификат TEST48 совпадает с TEST46 R1. Это тестовая, отладочная сборка, не магазинная версия RuStore.
+
+[Предыдущая TEST46 R1](https://github.com/grusvitos-commits/ARIS-Updates/releases/tag/test-v46).
 
 Старые файлы в Releases оставлены для истории. Перед обновлением сохраните резервную копию заметок вне приложения. Не удаляйте установленный АРИС и не очищайте данные.
 
-В старых версиях встроенный TEST-канал пока предлагает TEST44. Чтобы получить TEST46 R1, скачайте APK по ссылке выше.
+В старых версиях встроенный TEST-канал пока предлагает TEST44. Чтобы получить TEST48, скачайте APK по ссылке выше. Канал встроенного обновления не переключён.
 
 [История версий и файлы](https://github.com/grusvitos-commits/ARIS-Updates/releases)
 
