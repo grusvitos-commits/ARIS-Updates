@@ -1,12 +1,34 @@
 # АРИС Блокнот для Android
 
-**Бесплатный блокнот для повседневных задач.** Проект развивается с учётом обратной связи пользователей.
+**Бесплатный офлайн-блокнот для Android без рекламы.** Записывайте идеи, планируйте дела и организуйте заметки в одном приложении.
 
 ## Возможности
 
-- Заметки и организация дел.
-- Календарь и учёт времени.
-- Распознавание текста из PDF и изображений в офлайн-сканере.
+- Быстрые заметки, темы и удобная организация записей.
+- Нумерованные и маркированные списки, чекбоксы и зачёркивание.
+- Календарь, дневные заметки и планирование событий.
+- Таймкипер для задач и контроля времени.
+- Офлайн-распознавание текста из PDF и изображений, редактирование и перенос результата в блокнот.
+- Настраиваемое оформление: цветовые темы, шрифты, смена декоративных баннеров и возможность скрыть баннер.
+- Автосохранение заметок, локальное хранение и резервные копии.
+
+## English — ARIS Notebook
+
+**A free, offline-first note-taking app for Android, without ads.**
+
+- Quick notes, topics, and easy organization.
+- Numbered and bulleted lists, checklists, and strikethrough.
+- Calendar, daily notes, and event planning.
+- Timekeeper for tasks and time management.
+- Offline text recognition from PDFs and images; edit and add results to notes.
+- Customizable appearance: color themes, fonts, and interchangeable decorative banners that can also be hidden.
+- Automatic saving, local storage, and backups.
+
+The current app interface is in Russian. We are working on English-language support for the next test version.
+
+[Download TEST48](https://github.com/grusvitos-commits/ARIS-Updates/releases/tag/test-v48) · [Share feedback](https://github.com/grusvitos-commits/ARIS-Updates/issues)
+
+TEST48 is a test/debug APK, not the RuStore release. Back up your notes before updating. Do not uninstall the existing app or clear its data.
 
 ## Скачать приложение
 
